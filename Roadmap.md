@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Phase 1: Unit Testing Framework
 
 The goal of this phase is to create a unit testing framework that will be used to test the implementation of the estimation algorithms.
