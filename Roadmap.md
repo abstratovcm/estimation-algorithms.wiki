@@ -1,8 +1,8 @@
-## Phase 1: Unit Testing Framework
+# Phase 1: Unit Testing Framework
 
 The goal of this phase is to create a unit testing framework that will be used to test the implementation of the estimation algorithms.
 
-### Tasks
+## Tasks
 
 1. Define assertion functions that test a specific condition and either pass or fail the test. Use the following functions:
    * `assertTrue(condition)`: Passes the test if the `condition` is true, fails otherwise.
@@ -22,11 +22,11 @@ The goal of this phase is to create a unit testing framework that will be used t
 5. Define reporting functions to report the results of the tests. Use the following function for now:
    * `consoleReport(suite)`: A method that writes the results of the tests to the console. It could print the name of each test and whether it passed or failed.
 
-## Phase 2: Matrix Class
+# Phase 2: Matrix Class
 
 The goal of this phase is to create a Matrix class that will be used in the implementation of the estimation algorithms.
 
-### Tasks
+## Tasks
 1. Implement the Matrix class with the following operations:
    * Addition and subtraction of matrices
    * Scalar multiplication of matrices
@@ -37,11 +37,11 @@ The goal of this phase is to create a Matrix class that will be used in the impl
 
 2. Write tests for the Matrix class using the unit testing framework to ensure it works as expected.
 
-## Phase 3: Kalman Filter Class
+# Phase 3: Kalman Filter Class
 
 The goal of this phase is to implement the Kalman filter using the Matrix class.
 
-### Tasks
+## Tasks
 
 1. Implement the Kalman filter with the following methods:
    * `initialize(state, covariance)`: A method to set the initial state and covariance.
