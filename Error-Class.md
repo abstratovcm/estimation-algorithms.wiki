@@ -1,4 +1,6 @@
-# Preprocessor definition
+The `Error` class is used for creating custom error messages with line number and file name information in C++ programs.
+
+# Preprocessor Definition
 
 The preprocessor definition `Exception(message)` is defined as `Error(message, __LINE__, __FILE__)`, which creates an instance of the `Error` class with the provided message, line number, and file name (the line number and file name are from where the `Exception(message)` was called).
 
